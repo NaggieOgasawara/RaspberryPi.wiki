@@ -7,7 +7,7 @@ Welcome to the RaspberryPi wiki!
 * gcc           8.3.0
 
 ## 環境作成時の問題
-./configure 時にパッケージ不足で出るエラー。
+./configure 時にパッケージ不足で出るエラー。それぞれ不足パッケージをインストール。
 * makeinfo -> texinfo
 * help2man -> help2man
 * libtool  -> libtool-bin
