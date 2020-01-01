@@ -1,6 +1,8 @@
 Welcome to the RaspberryPi wiki!
-(2019.12.19 現在)
+
 ### 環境
+(2019.12.19 現在)
+* Ubuntu 18.04
 * crosstool-ng  1.24.0
 * gcc           8.3.0
 
