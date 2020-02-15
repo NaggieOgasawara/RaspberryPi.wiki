@@ -21,6 +21,8 @@ Welcome to the RaspberryPi wiki!
 ### コンパイルエラー
 syscalls.c 中にシンタックスエラーが含まれるが、原因不明の為、試しにコメントアウトしたら正常にコンパイルできた
 /* Forward prototypes.  */の範囲全部
+↑
+この問題はInterface2017/02のソースを使う事で根本解決したような気がする。
 
 ### frame buffer初期時の問題
 MAIL_BOXの読み込み方法に問題があり、→別からソースを拾ってきて解決https://qiita.com/fireflower0/items/142d959d103769a94502
